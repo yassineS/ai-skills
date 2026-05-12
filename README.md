@@ -41,6 +41,10 @@ List what's available before installing:
 npx skills add yassineS/ai-skills --list
 ```
 
+### Claude Desktop
+
+`npx skills` doesn't target the Claude Desktop app. Instead, download a `.skill` archive from the [latest release](https://github.com/yassineS/ai-skills/releases/latest) and upload it in **Settings → Capabilities → Skills**.
+
 ### Manually
 
 Clone and copy any skill folder into your Claude skills location:
